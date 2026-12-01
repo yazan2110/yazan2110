@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 760 330" width="760" height="330">
+  <defs>
+    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00f0ff"/>
+      <stop offset="1" stop-color="#ff00c8"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      text{font-family:'Courier New',Courier,monospace;font-size:17px;font-weight:700}
+      .p{fill:#ff00c8}.c{fill:#ffffff}.o{fill:#00f0ff}.d{fill:#9b8ec4}.y{fill:#ffe259}
+      .l{opacity:0;animation:show .01s forwards}
+      .t{clip-path:inset(0 100% 0 0);animation:type .9s steps(26) forwards}
+      @keyframes show{to{opacity:1}}
+      @keyframes type{to{clip-path:inset(0 0 0 0)}}
+      .cur{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .border{stroke-dasharray:12 6;animation:dash 4s linear infinite}
+      @keyframes dash{to{stroke-dashoffset:-180}}
+    </style>
+  </defs>
+
+  <rect x="4" y="4" width="752" height="322" rx="14" fill="#0b0618"/>
+  <rect class="border" x="4" y="4" width="752" height="322" rx="14" fill="none" stroke="url(#bd)" stroke-width="2.5" filter="url(#glow)"/>
+  <rect x="4" y="4" width="752" height="38" rx="14" fill="#160c2b"/>
+  <rect x="4" y="30" width="752" height="12" fill="#160c2b"/>
+  <circle cx="30" cy="23" r="7" fill="#ff5f56"/>
+  <circle cx="54" cy="23" r="7" fill="#ffbd2e"/>
+  <circle cx="78" cy="23" r="7" fill="#27c93f"/>
+  <text x="380" y="28" text-anchor="middle" class="d" style="font-size:14px">yazan@belgrade: ~</text>
+
+  <g>
+    <text x="26" y="76" class="t" style="animation-delay:.3s"><tspan class="p">❯</tspan><tspan class="c"> whoami</tspan></text>
+    <text x="26" y="100" class="l o" style="animation-delay:1.3s">yazan_asha — developer, builder, automator</text>
+
+    <text x="26" y="136" class="t" style="animation-delay:1.8s"><tspan class="p">❯</tspan><tspan class="c"> cat location.txt</tspan></text>
+    <text x="26" y="160" class="l o" style="animation-delay:2.8s">Belgrade, Serbia · UTC+1</text>
+
+    <text x="26" y="196" class="t" style="animation-delay:3.3s"><tspan class="p">❯</tspan><tspan class="c"> ls ~/projects</tspan></text>
+    <text x="26" y="220" class="l y" style="animation-delay:4.3s">jarvis-voice-assistant/   company-registry-data/   legal-tech/</text>
+
+    <text x="26" y="256" class="t" style="animation-delay:4.8s"><tspan class="p">❯</tspan><tspan class="c"> echo $STATUS</tspan></text>
+    <text x="26" y="280" class="l o" style="animation-delay:5.8s">🚀 building something crazy...</text>
+
+    <text x="26" y="310" class="l" style="animation-delay:6.3s"><tspan class="p">❯</tspan><tspan class="c cur"> █</tspan></text>
+  </g>
+</svg>
